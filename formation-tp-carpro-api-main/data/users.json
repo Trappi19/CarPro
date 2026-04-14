@@ -1,0 +1,17 @@
+[
+  {
+    "id": "usr-001",
+    "name": "Admin CarPro",
+    "email": "admin@carpro.local",
+    "password": "admin123",
+    "role": "admin"
+  },
+  {
+    "id": "usr-002",
+    "name": "Commercial CarPro",
+    "email": "sales@carpro.local",
+    "password": "sales123",
+    "role": "sales"
+  }
+]
+

@@ -1,0 +1,1302 @@
+[
+  {
+    "id": "sale-001",
+    "vehicleId": "veh-003",
+    "soldAt": "2026-03-10",
+    "client": {
+      "firstName": "Laura",
+      "lastName": "Martin",
+      "email": "laura.martin@example.com"
+    },
+    "amount": 18490,
+    "currency": "EUR",
+    "invoicePath": "/invoices/TEST_PDF.pdf"
+  },
+  {
+    "id": "sale-002",
+    "vehicleId": "veh-004",
+    "soldAt": "2026-03-28",
+    "client": {
+      "firstName": "Youssef",
+      "lastName": "Benaissa",
+      "email": "y.benaissa@example.com"
+    },
+    "amount": 16990,
+    "currency": "EUR",
+    "invoicePath": "/invoices/TEST_PDF.pdf"
+  },
+  {
+    "id": "sale-003",
+    "vehicleId": "veh-005",
+    "soldAt": "2025-05-02",
+    "client": {
+      "firstName": "Chloé",
+      "lastName": "Robert",
+      "email": "chloé.robert.003@example.com"
+    },
+    "amount": 17235,
+    "currency": "EUR",
+    "invoicePath": "/invoices/TEST_PDF.pdf"
+  },
+  {
+    "id": "sale-004",
+    "vehicleId": "veh-006",
+    "soldAt": "2025-05-05",
+    "client": {
+      "firstName": "Hugo",
+      "lastName": "Richard",
+      "email": "hugo.richard.004@example.com"
+    },
+    "amount": 7990,
+    "currency": "EUR",
+    "invoicePath": "/invoices/TEST_PDF.pdf"
+  },
+  {
+    "id": "sale-005",
+    "vehicleId": "veh-007",
+    "soldAt": "2025-05-08",
+    "client": {
+      "firstName": "Lina",
+      "lastName": "Durand",
+      "email": "lina.durand.005@example.com"
+    },
+    "amount": 12493,
+    "currency": "EUR",
+    "invoicePath": "/invoices/TEST_PDF.pdf"
+  },
+  {
+    "id": "sale-006",
+    "vehicleId": "veh-008",
+    "soldAt": "2025-05-11",
+    "client": {
+      "firstName": "Noah",
+      "lastName": "Dubois",
+      "email": "noah.dubois.006@example.com"
+    },
+    "amount": 11072,
+    "currency": "EUR",
+    "invoicePath": "/invoices/TEST_PDF.pdf"
+  },
+  {
+    "id": "sale-007",
+    "vehicleId": "veh-009",
+    "soldAt": "2025-05-14",
+    "client": {
+      "firstName": "Manon",
+      "lastName": "Moreau",
+      "email": "manon.moreau.007@example.com"
+    },
+    "amount": 12751,
+    "currency": "EUR",
+    "invoicePath": "/invoices/TEST_PDF.pdf"
+  },
+  {
+    "id": "sale-008",
+    "vehicleId": "veh-010",
+    "soldAt": "2025-05-17",
+    "client": {
+      "firstName": "Louis",
+      "lastName": "Laurent",
+      "email": "louis.laurent.008@example.com"
+    },
+    "amount": 13830,
+    "currency": "EUR",
+    "invoicePath": "/invoices/TEST_PDF.pdf"
+  },
+  {
+    "id": "sale-009",
+    "vehicleId": "veh-011",
+    "soldAt": "2025-05-20",
+    "client": {
+      "firstName": "Sarah",
+      "lastName": "Simon",
+      "email": "sarah.simon.009@example.com"
+    },
+    "amount": 15409,
+    "currency": "EUR",
+    "invoicePath": "/invoices/TEST_PDF.pdf"
+  },
+  {
+    "id": "sale-010",
+    "vehicleId": "veh-012",
+    "soldAt": "2025-05-23",
+    "client": {
+      "firstName": "Mehdi",
+      "lastName": "Michel",
+      "email": "mehdi.michel.010@example.com"
+    },
+    "amount": 9488,
+    "currency": "EUR",
+    "invoicePath": "/invoices/TEST_PDF.pdf"
+  },
+  {
+    "id": "sale-011",
+    "vehicleId": "veh-013",
+    "soldAt": "2025-06-02",
+    "client": {
+      "firstName": "Inès",
+      "lastName": "Lefevre",
+      "email": "inès.lefevre.011@example.com"
+    },
+    "amount": 25667,
+    "currency": "EUR",
+    "invoicePath": "/invoices/TEST_PDF.pdf"
+  },
+  {
+    "id": "sale-012",
+    "vehicleId": "veh-014",
+    "soldAt": "2025-06-05",
+    "client": {
+      "firstName": "Tom",
+      "lastName": "Leroy",
+      "email": "tom.leroy.012@example.com"
+    },
+    "amount": 26746,
+    "currency": "EUR",
+    "invoicePath": "/invoices/TEST_PDF.pdf"
+  },
+  {
+    "id": "sale-013",
+    "vehicleId": "veh-015",
+    "soldAt": "2025-06-08",
+    "client": {
+      "firstName": "Camille",
+      "lastName": "Roux",
+      "email": "camille.roux.013@example.com"
+    },
+    "amount": 30825,
+    "currency": "EUR",
+    "invoicePath": "/invoices/TEST_PDF.pdf"
+  },
+  {
+    "id": "sale-014",
+    "vehicleId": "veh-016",
+    "soldAt": "2025-06-11",
+    "client": {
+      "firstName": "Mathis",
+      "lastName": "Fournier",
+      "email": "mathis.fournier.014@example.com"
+    },
+    "amount": 19904,
+    "currency": "EUR",
+    "invoicePath": "/invoices/TEST_PDF.pdf"
+  },
+  {
+    "id": "sale-015",
+    "vehicleId": "veh-017",
+    "soldAt": "2025-06-14",
+    "client": {
+      "firstName": "Nina",
+      "lastName": "Girard",
+      "email": "nina.girard.015@example.com"
+    },
+    "amount": 12583,
+    "currency": "EUR",
+    "invoicePath": "/invoices/TEST_PDF.pdf"
+  },
+  {
+    "id": "sale-016",
+    "vehicleId": "veh-018",
+    "soldAt": "2025-06-17",
+    "client": {
+      "firstName": "Enzo",
+      "lastName": "Andre",
+      "email": "enzo.andre.016@example.com"
+    },
+    "amount": 10662,
+    "currency": "EUR",
+    "invoicePath": "/invoices/TEST_PDF.pdf"
+  },
+  {
+    "id": "sale-017",
+    "vehicleId": "veh-019",
+    "soldAt": "2025-06-20",
+    "client": {
+      "firstName": "Jade",
+      "lastName": "Mercier",
+      "email": "jade.mercier.017@example.com"
+    },
+    "amount": 16841,
+    "currency": "EUR",
+    "invoicePath": "/invoices/TEST_PDF.pdf"
+  },
+  {
+    "id": "sale-018",
+    "vehicleId": "veh-020",
+    "soldAt": "2025-06-23",
+    "client": {
+      "firstName": "Adam",
+      "lastName": "Dupont",
+      "email": "adam.dupont.018@example.com"
+    },
+    "amount": 12920,
+    "currency": "EUR",
+    "invoicePath": "/invoices/TEST_PDF.pdf"
+  },
+  {
+    "id": "sale-019",
+    "vehicleId": "veh-021",
+    "soldAt": "2025-07-02",
+    "client": {
+      "firstName": "Mila",
+      "lastName": "Lambert",
+      "email": "mila.lambert.019@example.com"
+    },
+    "amount": 12999,
+    "currency": "EUR",
+    "invoicePath": "/invoices/TEST_PDF.pdf"
+  },
+  {
+    "id": "sale-020",
+    "vehicleId": "veh-022",
+    "soldAt": "2025-07-05",
+    "client": {
+      "firstName": "Nathan",
+      "lastName": "Bonnet",
+      "email": "nathan.bonnet.020@example.com"
+    },
+    "amount": 20078,
+    "currency": "EUR",
+    "invoicePath": "/invoices/TEST_PDF.pdf"
+  },
+  {
+    "id": "sale-021",
+    "vehicleId": "veh-023",
+    "soldAt": "2025-07-08",
+    "client": {
+      "firstName": "Léa",
+      "lastName": "Francois",
+      "email": "léa.francois.021@example.com"
+    },
+    "amount": 10157,
+    "currency": "EUR",
+    "invoicePath": "/invoices/TEST_PDF.pdf"
+  },
+  {
+    "id": "sale-022",
+    "vehicleId": "veh-024",
+    "soldAt": "2025-07-11",
+    "client": {
+      "firstName": "Axel",
+      "lastName": "Martinez",
+      "email": "axel.martinez.022@example.com"
+    },
+    "amount": 21236,
+    "currency": "EUR",
+    "invoicePath": "/invoices/TEST_PDF.pdf"
+  },
+  {
+    "id": "sale-023",
+    "vehicleId": "veh-025",
+    "soldAt": "2025-07-14",
+    "client": {
+      "firstName": "Yanis",
+      "lastName": "Legrand",
+      "email": "yanis.legrand.023@example.com"
+    },
+    "amount": 20415,
+    "currency": "EUR",
+    "invoicePath": "/invoices/TEST_PDF.pdf"
+  },
+  {
+    "id": "sale-024",
+    "vehicleId": "veh-026",
+    "soldAt": "2025-07-17",
+    "client": {
+      "firstName": "Maya",
+      "lastName": "Garnier",
+      "email": "maya.garnier.024@example.com"
+    },
+    "amount": 11094,
+    "currency": "EUR",
+    "invoicePath": "/invoices/TEST_PDF.pdf"
+  },
+  {
+    "id": "sale-025",
+    "vehicleId": "veh-027",
+    "soldAt": "2025-07-20",
+    "client": {
+      "firstName": "Emma",
+      "lastName": "Bernard",
+      "email": "emma.bernard.025@example.com"
+    },
+    "amount": 11173,
+    "currency": "EUR",
+    "invoicePath": "/invoices/TEST_PDF.pdf"
+  },
+  {
+    "id": "sale-026",
+    "vehicleId": "veh-028",
+    "soldAt": "2025-07-23",
+    "client": {
+      "firstName": "Lucas",
+      "lastName": "Petit",
+      "email": "lucas.petit.026@example.com"
+    },
+    "amount": 9752,
+    "currency": "EUR",
+    "invoicePath": "/invoices/TEST_PDF.pdf"
+  },
+  {
+    "id": "sale-027",
+    "vehicleId": "veh-029",
+    "soldAt": "2025-08-02",
+    "client": {
+      "firstName": "Chloé",
+      "lastName": "Robert",
+      "email": "chloé.robert.027@example.com"
+    },
+    "amount": 10831,
+    "currency": "EUR",
+    "invoicePath": "/invoices/TEST_PDF.pdf"
+  },
+  {
+    "id": "sale-028",
+    "vehicleId": "veh-030",
+    "soldAt": "2025-08-05",
+    "client": {
+      "firstName": "Hugo",
+      "lastName": "Richard",
+      "email": "hugo.richard.028@example.com"
+    },
+    "amount": 11910,
+    "currency": "EUR",
+    "invoicePath": "/invoices/TEST_PDF.pdf"
+  },
+  {
+    "id": "sale-029",
+    "vehicleId": "veh-031",
+    "soldAt": "2025-08-08",
+    "client": {
+      "firstName": "Lina",
+      "lastName": "Durand",
+      "email": "lina.durand.029@example.com"
+    },
+    "amount": 18589,
+    "currency": "EUR",
+    "invoicePath": "/invoices/TEST_PDF.pdf"
+  },
+  {
+    "id": "sale-030",
+    "vehicleId": "veh-032",
+    "soldAt": "2025-08-11",
+    "client": {
+      "firstName": "Noah",
+      "lastName": "Dubois",
+      "email": "noah.dubois.030@example.com"
+    },
+    "amount": 12668,
+    "currency": "EUR",
+    "invoicePath": "/invoices/TEST_PDF.pdf"
+  },
+  {
+    "id": "sale-031",
+    "vehicleId": "veh-033",
+    "soldAt": "2025-08-14",
+    "client": {
+      "firstName": "Manon",
+      "lastName": "Moreau",
+      "email": "manon.moreau.031@example.com"
+    },
+    "amount": 23747,
+    "currency": "EUR",
+    "invoicePath": "/invoices/TEST_PDF.pdf"
+  },
+  {
+    "id": "sale-032",
+    "vehicleId": "veh-034",
+    "soldAt": "2025-08-17",
+    "client": {
+      "firstName": "Louis",
+      "lastName": "Laurent",
+      "email": "louis.laurent.032@example.com"
+    },
+    "amount": 25426,
+    "currency": "EUR",
+    "invoicePath": "/invoices/TEST_PDF.pdf"
+  },
+  {
+    "id": "sale-033",
+    "vehicleId": "veh-035",
+    "soldAt": "2025-08-20",
+    "client": {
+      "firstName": "Sarah",
+      "lastName": "Simon",
+      "email": "sarah.simon.033@example.com"
+    },
+    "amount": 29505,
+    "currency": "EUR",
+    "invoicePath": "/invoices/TEST_PDF.pdf"
+  },
+  {
+    "id": "sale-034",
+    "vehicleId": "veh-036",
+    "soldAt": "2025-08-23",
+    "client": {
+      "firstName": "Mehdi",
+      "lastName": "Michel",
+      "email": "mehdi.michel.034@example.com"
+    },
+    "amount": 18584,
+    "currency": "EUR",
+    "invoicePath": "/invoices/TEST_PDF.pdf"
+  },
+  {
+    "id": "sale-035",
+    "vehicleId": "veh-037",
+    "soldAt": "2025-09-02",
+    "client": {
+      "firstName": "Inès",
+      "lastName": "Lefevre",
+      "email": "inès.lefevre.035@example.com"
+    },
+    "amount": 15763,
+    "currency": "EUR",
+    "invoicePath": "/invoices/TEST_PDF.pdf"
+  },
+  {
+    "id": "sale-036",
+    "vehicleId": "veh-038",
+    "soldAt": "2025-09-05",
+    "client": {
+      "firstName": "Tom",
+      "lastName": "Leroy",
+      "email": "tom.leroy.036@example.com"
+    },
+    "amount": 13842,
+    "currency": "EUR",
+    "invoicePath": "/invoices/TEST_PDF.pdf"
+  },
+  {
+    "id": "sale-037",
+    "vehicleId": "veh-039",
+    "soldAt": "2025-09-08",
+    "client": {
+      "firstName": "Camille",
+      "lastName": "Roux",
+      "email": "camille.roux.037@example.com"
+    },
+    "amount": 14921,
+    "currency": "EUR",
+    "invoicePath": "/invoices/TEST_PDF.pdf"
+  },
+  {
+    "id": "sale-038",
+    "vehicleId": "veh-040",
+    "soldAt": "2025-09-11",
+    "client": {
+      "firstName": "Mathis",
+      "lastName": "Fournier",
+      "email": "mathis.fournier.038@example.com"
+    },
+    "amount": 11000,
+    "currency": "EUR",
+    "invoicePath": "/invoices/TEST_PDF.pdf"
+  },
+  {
+    "id": "sale-039",
+    "vehicleId": "veh-041",
+    "soldAt": "2025-09-14",
+    "client": {
+      "firstName": "Nina",
+      "lastName": "Girard",
+      "email": "nina.girard.039@example.com"
+    },
+    "amount": 11079,
+    "currency": "EUR",
+    "invoicePath": "/invoices/TEST_PDF.pdf"
+  },
+  {
+    "id": "sale-040",
+    "vehicleId": "veh-042",
+    "soldAt": "2025-09-17",
+    "client": {
+      "firstName": "Enzo",
+      "lastName": "Andre",
+      "email": "enzo.andre.040@example.com"
+    },
+    "amount": 18158,
+    "currency": "EUR",
+    "invoicePath": "/invoices/TEST_PDF.pdf"
+  },
+  {
+    "id": "sale-041",
+    "vehicleId": "veh-043",
+    "soldAt": "2025-09-20",
+    "client": {
+      "firstName": "Jade",
+      "lastName": "Mercier",
+      "email": "jade.mercier.041@example.com"
+    },
+    "amount": 13937,
+    "currency": "EUR",
+    "invoicePath": "/invoices/TEST_PDF.pdf"
+  },
+  {
+    "id": "sale-042",
+    "vehicleId": "veh-044",
+    "soldAt": "2025-09-23",
+    "client": {
+      "firstName": "Adam",
+      "lastName": "Dupont",
+      "email": "adam.dupont.042@example.com"
+    },
+    "amount": 25016,
+    "currency": "EUR",
+    "invoicePath": "/invoices/TEST_PDF.pdf"
+  },
+  {
+    "id": "sale-043",
+    "vehicleId": "veh-045",
+    "soldAt": "2025-10-02",
+    "client": {
+      "firstName": "Mila",
+      "lastName": "Lambert",
+      "email": "mila.lambert.043@example.com"
+    },
+    "amount": 19095,
+    "currency": "EUR",
+    "invoicePath": "/invoices/TEST_PDF.pdf"
+  },
+  {
+    "id": "sale-044",
+    "vehicleId": "veh-046",
+    "soldAt": "2025-10-05",
+    "client": {
+      "firstName": "Nathan",
+      "lastName": "Bonnet",
+      "email": "nathan.bonnet.044@example.com"
+    },
+    "amount": 9174,
+    "currency": "EUR",
+    "invoicePath": "/invoices/TEST_PDF.pdf"
+  },
+  {
+    "id": "sale-045",
+    "vehicleId": "veh-047",
+    "soldAt": "2025-10-08",
+    "client": {
+      "firstName": "Léa",
+      "lastName": "Francois",
+      "email": "léa.francois.045@example.com"
+    },
+    "amount": 9253,
+    "currency": "EUR",
+    "invoicePath": "/invoices/TEST_PDF.pdf"
+  },
+  {
+    "id": "sale-046",
+    "vehicleId": "veh-048",
+    "soldAt": "2025-10-11",
+    "client": {
+      "firstName": "Axel",
+      "lastName": "Martinez",
+      "email": "axel.martinez.046@example.com"
+    },
+    "amount": 7990,
+    "currency": "EUR",
+    "invoicePath": "/invoices/TEST_PDF.pdf"
+  },
+  {
+    "id": "sale-047",
+    "vehicleId": "veh-049",
+    "soldAt": "2025-10-14",
+    "client": {
+      "firstName": "Yanis",
+      "lastName": "Legrand",
+      "email": "yanis.legrand.047@example.com"
+    },
+    "amount": 14011,
+    "currency": "EUR",
+    "invoicePath": "/invoices/TEST_PDF.pdf"
+  },
+  {
+    "id": "sale-048",
+    "vehicleId": "veh-050",
+    "soldAt": "2025-10-17",
+    "client": {
+      "firstName": "Maya",
+      "lastName": "Garnier",
+      "email": "maya.garnier.048@example.com"
+    },
+    "amount": 15090,
+    "currency": "EUR",
+    "invoicePath": "/invoices/TEST_PDF.pdf"
+  },
+  {
+    "id": "sale-049",
+    "vehicleId": "veh-051",
+    "soldAt": "2025-10-20",
+    "client": {
+      "firstName": "Emma",
+      "lastName": "Bernard",
+      "email": "emma.bernard.049@example.com"
+    },
+    "amount": 17269,
+    "currency": "EUR",
+    "invoicePath": "/invoices/TEST_PDF.pdf"
+  },
+  {
+    "id": "sale-050",
+    "vehicleId": "veh-052",
+    "soldAt": "2025-10-23",
+    "client": {
+      "firstName": "Lucas",
+      "lastName": "Petit",
+      "email": "lucas.petit.050@example.com"
+    },
+    "amount": 11348,
+    "currency": "EUR",
+    "invoicePath": "/invoices/TEST_PDF.pdf"
+  },
+  {
+    "id": "sale-051",
+    "vehicleId": "veh-053",
+    "soldAt": "2025-11-02",
+    "client": {
+      "firstName": "Chloé",
+      "lastName": "Robert",
+      "email": "chloé.robert.051@example.com"
+    },
+    "amount": 22427,
+    "currency": "EUR",
+    "invoicePath": "/invoices/TEST_PDF.pdf"
+  },
+  {
+    "id": "sale-052",
+    "vehicleId": "veh-054",
+    "soldAt": "2025-11-05",
+    "client": {
+      "firstName": "Hugo",
+      "lastName": "Richard",
+      "email": "hugo.richard.052@example.com"
+    },
+    "amount": 23506,
+    "currency": "EUR",
+    "invoicePath": "/invoices/TEST_PDF.pdf"
+  },
+  {
+    "id": "sale-053",
+    "vehicleId": "veh-055",
+    "soldAt": "2025-11-08",
+    "client": {
+      "firstName": "Lina",
+      "lastName": "Durand",
+      "email": "lina.durand.053@example.com"
+    },
+    "amount": 32685,
+    "currency": "EUR",
+    "invoicePath": "/invoices/TEST_PDF.pdf"
+  },
+  {
+    "id": "sale-054",
+    "vehicleId": "veh-056",
+    "soldAt": "2025-11-11",
+    "client": {
+      "firstName": "Noah",
+      "lastName": "Dubois",
+      "email": "noah.dubois.054@example.com"
+    },
+    "amount": 21764,
+    "currency": "EUR",
+    "invoicePath": "/invoices/TEST_PDF.pdf"
+  },
+  {
+    "id": "sale-055",
+    "vehicleId": "veh-057",
+    "soldAt": "2025-11-14",
+    "client": {
+      "firstName": "Manon",
+      "lastName": "Moreau",
+      "email": "manon.moreau.055@example.com"
+    },
+    "amount": 13843,
+    "currency": "EUR",
+    "invoicePath": "/invoices/TEST_PDF.pdf"
+  },
+  {
+    "id": "sale-056",
+    "vehicleId": "veh-058",
+    "soldAt": "2025-11-17",
+    "client": {
+      "firstName": "Louis",
+      "lastName": "Laurent",
+      "email": "louis.laurent.056@example.com"
+    },
+    "amount": 11922,
+    "currency": "EUR",
+    "invoicePath": "/invoices/TEST_PDF.pdf"
+  },
+  {
+    "id": "sale-057",
+    "vehicleId": "veh-059",
+    "soldAt": "2025-11-20",
+    "client": {
+      "firstName": "Sarah",
+      "lastName": "Simon",
+      "email": "sarah.simon.057@example.com"
+    },
+    "amount": 13001,
+    "currency": "EUR",
+    "invoicePath": "/invoices/TEST_PDF.pdf"
+  },
+  {
+    "id": "sale-058",
+    "vehicleId": "veh-060",
+    "soldAt": "2025-11-23",
+    "client": {
+      "firstName": "Mehdi",
+      "lastName": "Michel",
+      "email": "mehdi.michel.058@example.com"
+    },
+    "amount": 9680,
+    "currency": "EUR",
+    "invoicePath": "/invoices/TEST_PDF.pdf"
+  },
+  {
+    "id": "sale-059",
+    "vehicleId": "veh-061",
+    "soldAt": "2025-12-02",
+    "client": {
+      "firstName": "Inès",
+      "lastName": "Lefevre",
+      "email": "inès.lefevre.059@example.com"
+    },
+    "amount": 14859,
+    "currency": "EUR",
+    "invoicePath": "/invoices/TEST_PDF.pdf"
+  },
+  {
+    "id": "sale-060",
+    "vehicleId": "veh-062",
+    "soldAt": "2025-12-05",
+    "client": {
+      "firstName": "Tom",
+      "lastName": "Leroy",
+      "email": "tom.leroy.060@example.com"
+    },
+    "amount": 21938,
+    "currency": "EUR",
+    "invoicePath": "/invoices/TEST_PDF.pdf"
+  },
+  {
+    "id": "sale-061",
+    "vehicleId": "veh-063",
+    "soldAt": "2025-12-08",
+    "client": {
+      "firstName": "Camille",
+      "lastName": "Roux",
+      "email": "camille.roux.061@example.com"
+    },
+    "amount": 12017,
+    "currency": "EUR",
+    "invoicePath": "/invoices/TEST_PDF.pdf"
+  },
+  {
+    "id": "sale-062",
+    "vehicleId": "veh-064",
+    "soldAt": "2025-12-11",
+    "client": {
+      "firstName": "Mathis",
+      "lastName": "Fournier",
+      "email": "mathis.fournier.062@example.com"
+    },
+    "amount": 23096,
+    "currency": "EUR",
+    "invoicePath": "/invoices/TEST_PDF.pdf"
+  },
+  {
+    "id": "sale-063",
+    "vehicleId": "veh-065",
+    "soldAt": "2025-12-14",
+    "client": {
+      "firstName": "Nina",
+      "lastName": "Girard",
+      "email": "nina.girard.063@example.com"
+    },
+    "amount": 17175,
+    "currency": "EUR",
+    "invoicePath": "/invoices/TEST_PDF.pdf"
+  },
+  {
+    "id": "sale-064",
+    "vehicleId": "veh-066",
+    "soldAt": "2025-12-17",
+    "client": {
+      "firstName": "Enzo",
+      "lastName": "Andre",
+      "email": "enzo.andre.064@example.com"
+    },
+    "amount": 7990,
+    "currency": "EUR",
+    "invoicePath": "/invoices/TEST_PDF.pdf"
+  },
+  {
+    "id": "sale-065",
+    "vehicleId": "veh-067",
+    "soldAt": "2025-12-20",
+    "client": {
+      "firstName": "Jade",
+      "lastName": "Mercier",
+      "email": "jade.mercier.065@example.com"
+    },
+    "amount": 12433,
+    "currency": "EUR",
+    "invoicePath": "/invoices/TEST_PDF.pdf"
+  },
+  {
+    "id": "sale-066",
+    "vehicleId": "veh-068",
+    "soldAt": "2025-12-23",
+    "client": {
+      "firstName": "Adam",
+      "lastName": "Dupont",
+      "email": "adam.dupont.066@example.com"
+    },
+    "amount": 11612,
+    "currency": "EUR",
+    "invoicePath": "/invoices/TEST_PDF.pdf"
+  },
+  {
+    "id": "sale-067",
+    "vehicleId": "veh-069",
+    "soldAt": "2026-01-02",
+    "client": {
+      "firstName": "Mila",
+      "lastName": "Lambert",
+      "email": "mila.lambert.067@example.com"
+    },
+    "amount": 12691,
+    "currency": "EUR",
+    "invoicePath": "/invoices/TEST_PDF.pdf"
+  },
+  {
+    "id": "sale-068",
+    "vehicleId": "veh-070",
+    "soldAt": "2026-01-05",
+    "client": {
+      "firstName": "Nathan",
+      "lastName": "Bonnet",
+      "email": "nathan.bonnet.068@example.com"
+    },
+    "amount": 13770,
+    "currency": "EUR",
+    "invoicePath": "/invoices/TEST_PDF.pdf"
+  },
+  {
+    "id": "sale-069",
+    "vehicleId": "veh-071",
+    "soldAt": "2026-01-08",
+    "client": {
+      "firstName": "Léa",
+      "lastName": "Francois",
+      "email": "léa.francois.069@example.com"
+    },
+    "amount": 15349,
+    "currency": "EUR",
+    "invoicePath": "/invoices/TEST_PDF.pdf"
+  },
+  {
+    "id": "sale-070",
+    "vehicleId": "veh-072",
+    "soldAt": "2026-01-11",
+    "client": {
+      "firstName": "Axel",
+      "lastName": "Martinez",
+      "email": "axel.martinez.070@example.com"
+    },
+    "amount": 9428,
+    "currency": "EUR",
+    "invoicePath": "/invoices/TEST_PDF.pdf"
+  },
+  {
+    "id": "sale-071",
+    "vehicleId": "veh-073",
+    "soldAt": "2026-01-14",
+    "client": {
+      "firstName": "Yanis",
+      "lastName": "Legrand",
+      "email": "yanis.legrand.071@example.com"
+    },
+    "amount": 25607,
+    "currency": "EUR",
+    "invoicePath": "/invoices/TEST_PDF.pdf"
+  },
+  {
+    "id": "sale-072",
+    "vehicleId": "veh-074",
+    "soldAt": "2026-01-17",
+    "client": {
+      "firstName": "Maya",
+      "lastName": "Garnier",
+      "email": "maya.garnier.072@example.com"
+    },
+    "amount": 26686,
+    "currency": "EUR",
+    "invoicePath": "/invoices/TEST_PDF.pdf"
+  },
+  {
+    "id": "sale-073",
+    "vehicleId": "veh-075",
+    "soldAt": "2026-01-20",
+    "client": {
+      "firstName": "Emma",
+      "lastName": "Bernard",
+      "email": "emma.bernard.073@example.com"
+    },
+    "amount": 30765,
+    "currency": "EUR",
+    "invoicePath": "/invoices/TEST_PDF.pdf"
+  },
+  {
+    "id": "sale-074",
+    "vehicleId": "veh-076",
+    "soldAt": "2026-01-23",
+    "client": {
+      "firstName": "Lucas",
+      "lastName": "Petit",
+      "email": "lucas.petit.074@example.com"
+    },
+    "amount": 19844,
+    "currency": "EUR",
+    "invoicePath": "/invoices/TEST_PDF.pdf"
+  },
+  {
+    "id": "sale-075",
+    "vehicleId": "veh-077",
+    "soldAt": "2026-02-02",
+    "client": {
+      "firstName": "Chloé",
+      "lastName": "Robert",
+      "email": "chloé.robert.075@example.com"
+    },
+    "amount": 12523,
+    "currency": "EUR",
+    "invoicePath": "/invoices/TEST_PDF.pdf"
+  },
+  {
+    "id": "sale-076",
+    "vehicleId": "veh-078",
+    "soldAt": "2026-02-04",
+    "client": {
+      "firstName": "Hugo",
+      "lastName": "Richard",
+      "email": "hugo.richard.076@example.com"
+    },
+    "amount": 10602,
+    "currency": "EUR",
+    "invoicePath": "/invoices/TEST_PDF.pdf"
+  },
+  {
+    "id": "sale-077",
+    "vehicleId": "veh-079",
+    "soldAt": "2026-02-06",
+    "client": {
+      "firstName": "Lina",
+      "lastName": "Durand",
+      "email": "lina.durand.077@example.com"
+    },
+    "amount": 16781,
+    "currency": "EUR",
+    "invoicePath": "/invoices/TEST_PDF.pdf"
+  },
+  {
+    "id": "sale-078",
+    "vehicleId": "veh-080",
+    "soldAt": "2026-02-08",
+    "client": {
+      "firstName": "Noah",
+      "lastName": "Dubois",
+      "email": "noah.dubois.078@example.com"
+    },
+    "amount": 12860,
+    "currency": "EUR",
+    "invoicePath": "/invoices/TEST_PDF.pdf"
+  },
+  {
+    "id": "sale-079",
+    "vehicleId": "veh-081",
+    "soldAt": "2026-02-10",
+    "client": {
+      "firstName": "Manon",
+      "lastName": "Moreau",
+      "email": "manon.moreau.079@example.com"
+    },
+    "amount": 12939,
+    "currency": "EUR",
+    "invoicePath": "/invoices/TEST_PDF.pdf"
+  },
+  {
+    "id": "sale-080",
+    "vehicleId": "veh-082",
+    "soldAt": "2026-02-12",
+    "client": {
+      "firstName": "Louis",
+      "lastName": "Laurent",
+      "email": "louis.laurent.080@example.com"
+    },
+    "amount": 20018,
+    "currency": "EUR",
+    "invoicePath": "/invoices/TEST_PDF.pdf"
+  },
+  {
+    "id": "sale-081",
+    "vehicleId": "veh-083",
+    "soldAt": "2026-02-14",
+    "client": {
+      "firstName": "Sarah",
+      "lastName": "Simon",
+      "email": "sarah.simon.081@example.com"
+    },
+    "amount": 10097,
+    "currency": "EUR",
+    "invoicePath": "/invoices/TEST_PDF.pdf"
+  },
+  {
+    "id": "sale-082",
+    "vehicleId": "veh-084",
+    "soldAt": "2026-02-16",
+    "client": {
+      "firstName": "Mehdi",
+      "lastName": "Michel",
+      "email": "mehdi.michel.082@example.com"
+    },
+    "amount": 21176,
+    "currency": "EUR",
+    "invoicePath": "/invoices/TEST_PDF.pdf"
+  },
+  {
+    "id": "sale-083",
+    "vehicleId": "veh-085",
+    "soldAt": "2026-03-01",
+    "client": {
+      "firstName": "Inès",
+      "lastName": "Lefevre",
+      "email": "inès.lefevre.083@example.com"
+    },
+    "amount": 20955,
+    "currency": "EUR",
+    "invoicePath": "/invoices/TEST_PDF.pdf"
+  },
+  {
+    "id": "sale-084",
+    "vehicleId": "veh-086",
+    "soldAt": "2026-03-03",
+    "client": {
+      "firstName": "Tom",
+      "lastName": "Leroy",
+      "email": "tom.leroy.084@example.com"
+    },
+    "amount": 11034,
+    "currency": "EUR",
+    "invoicePath": "/invoices/TEST_PDF.pdf"
+  },
+  {
+    "id": "sale-085",
+    "vehicleId": "veh-087",
+    "soldAt": "2026-03-05",
+    "client": {
+      "firstName": "Camille",
+      "lastName": "Roux",
+      "email": "camille.roux.085@example.com"
+    },
+    "amount": 11113,
+    "currency": "EUR",
+    "invoicePath": "/invoices/TEST_PDF.pdf"
+  },
+  {
+    "id": "sale-086",
+    "vehicleId": "veh-088",
+    "soldAt": "2026-03-07",
+    "client": {
+      "firstName": "Mathis",
+      "lastName": "Fournier",
+      "email": "mathis.fournier.086@example.com"
+    },
+    "amount": 9692,
+    "currency": "EUR",
+    "invoicePath": "/invoices/TEST_PDF.pdf"
+  },
+  {
+    "id": "sale-087",
+    "vehicleId": "veh-089",
+    "soldAt": "2026-03-09",
+    "client": {
+      "firstName": "Nina",
+      "lastName": "Girard",
+      "email": "nina.girard.087@example.com"
+    },
+    "amount": 10771,
+    "currency": "EUR",
+    "invoicePath": "/invoices/TEST_PDF.pdf"
+  },
+  {
+    "id": "sale-088",
+    "vehicleId": "veh-090",
+    "soldAt": "2026-03-14",
+    "client": {
+      "firstName": "Enzo",
+      "lastName": "Andre",
+      "email": "enzo.andre.088@example.com"
+    },
+    "amount": 11850,
+    "currency": "EUR",
+    "invoicePath": "/invoices/TEST_PDF.pdf"
+  },
+  {
+    "id": "sale-089",
+    "vehicleId": "veh-091",
+    "soldAt": "2026-03-17",
+    "client": {
+      "firstName": "Jade",
+      "lastName": "Mercier",
+      "email": "jade.mercier.089@example.com"
+    },
+    "amount": 18529,
+    "currency": "EUR",
+    "invoicePath": "/invoices/TEST_PDF.pdf"
+  },
+  {
+    "id": "sale-090",
+    "vehicleId": "veh-092",
+    "soldAt": "2026-03-20",
+    "client": {
+      "firstName": "Adam",
+      "lastName": "Dupont",
+      "email": "adam.dupont.090@example.com"
+    },
+    "amount": 12608,
+    "currency": "EUR",
+    "invoicePath": "/invoices/TEST_PDF.pdf"
+  },
+  {
+    "id": "sale-091",
+    "vehicleId": "veh-093",
+    "soldAt": "2026-03-23",
+    "client": {
+      "firstName": "Mila",
+      "lastName": "Lambert",
+      "email": "mila.lambert.091@example.com"
+    },
+    "amount": 24287,
+    "currency": "EUR",
+    "invoicePath": "/invoices/TEST_PDF.pdf"
+  },
+  {
+    "id": "sale-092",
+    "vehicleId": "veh-094",
+    "soldAt": "2026-04-01",
+    "client": {
+      "firstName": "Nathan",
+      "lastName": "Bonnet",
+      "email": "nathan.bonnet.092@example.com"
+    },
+    "amount": 25366,
+    "currency": "EUR",
+    "invoicePath": "/invoices/TEST_PDF.pdf"
+  },
+  {
+    "id": "sale-093",
+    "vehicleId": "veh-095",
+    "soldAt": "2026-04-02",
+    "client": {
+      "firstName": "Léa",
+      "lastName": "Francois",
+      "email": "léa.francois.093@example.com"
+    },
+    "amount": 29445,
+    "currency": "EUR",
+    "invoicePath": "/invoices/TEST_PDF.pdf"
+  },
+  {
+    "id": "sale-094",
+    "vehicleId": "veh-096",
+    "soldAt": "2026-04-03",
+    "client": {
+      "firstName": "Axel",
+      "lastName": "Martinez",
+      "email": "axel.martinez.094@example.com"
+    },
+    "amount": 18524,
+    "currency": "EUR",
+    "invoicePath": "/invoices/TEST_PDF.pdf"
+  },
+  {
+    "id": "sale-095",
+    "vehicleId": "veh-097",
+    "soldAt": "2026-04-04",
+    "client": {
+      "firstName": "Yanis",
+      "lastName": "Legrand",
+      "email": "yanis.legrand.095@example.com"
+    },
+    "amount": 15703,
+    "currency": "EUR",
+    "invoicePath": "/invoices/TEST_PDF.pdf"
+  },
+  {
+    "id": "sale-096",
+    "vehicleId": "veh-098",
+    "soldAt": "2026-04-05",
+    "client": {
+      "firstName": "Maya",
+      "lastName": "Garnier",
+      "email": "maya.garnier.096@example.com"
+    },
+    "amount": 13782,
+    "currency": "EUR",
+    "invoicePath": "/invoices/TEST_PDF.pdf"
+  },
+  {
+    "id": "sale-097",
+    "vehicleId": "veh-099",
+    "soldAt": "2026-04-06",
+    "client": {
+      "firstName": "Emma",
+      "lastName": "Bernard",
+      "email": "emma.bernard.097@example.com"
+    },
+    "amount": 14861,
+    "currency": "EUR",
+    "invoicePath": "/invoices/TEST_PDF.pdf"
+  },
+  {
+    "id": "sale-098",
+    "vehicleId": "veh-100",
+    "soldAt": "2026-04-07",
+    "client": {
+      "firstName": "Lucas",
+      "lastName": "Petit",
+      "email": "lucas.petit.098@example.com"
+    },
+    "amount": 10940,
+    "currency": "EUR",
+    "invoicePath": "/invoices/TEST_PDF.pdf"
+  },
+  {
+    "id": "sale-099",
+    "vehicleId": "veh-101",
+    "soldAt": "2026-04-08",
+    "client": {
+      "firstName": "Chloé",
+      "lastName": "Robert",
+      "email": "chloé.robert.099@example.com"
+    },
+    "amount": 11019,
+    "currency": "EUR",
+    "invoicePath": "/invoices/TEST_PDF.pdf"
+  },
+  {
+    "id": "sale-100",
+    "vehicleId": "veh-102",
+    "soldAt": "2026-04-09",
+    "client": {
+      "firstName": "Hugo",
+      "lastName": "Richard",
+      "email": "hugo.richard.100@example.com"
+    },
+    "amount": 18698,
+    "currency": "EUR",
+    "invoicePath": "/invoices/TEST_PDF.pdf"
+  }
+]
