@@ -1,5 +1,6 @@
 import axios from 'axios'
 import './style.css'
+import { Chart } from 'chart.js';
 
 const api = axios.create({
   baseURL: import.meta.env.VITE_API_URL || 'http://localhost:3000'
@@ -44,6 +45,15 @@ app.innerHTML = `
         <h2>Ventes</h2>
         <pre id="sales-output" class="output">Aucune donnée chargée.</pre>
       </article>
+
+      <div id="sales-chart-container">
+        <canvas id="sales-chart"></canvas>
+        <div id="pagination-controls">
+          <button id="prev-page" disabled>Précédent</button>
+          <span id="current-page">Page 1</span>
+          <button id="next-page">Suivant</button>
+        </div>
+      </div>
     </section>
   </main>
 `
@@ -129,6 +139,92 @@ function renderVehicles(vehicles) {
 function renderSales(sales) {
   salesOutput.textContent = JSON.stringify(sales.slice(0, 5), null, 2)
 }
+
+function setLoading(state) {
+  salesOutput.textContent = state ? 'Chargement...' : '';
+}
+
+function renderSalesChart(sales) {
+  const labels = sales.map((sale) => sale.date);
+  const data = sales.map((sale) => sale.amount);
+
+  const ctx = document.getElementById('sales-chart').getContext('2d');
+
+  if (salesChart) {
+    salesChart.destroy();
+  }
+
+  salesChart = new Chart(ctx, {
+    type: 'bar',
+    data: {
+      labels,
+      datasets: [
+        {
+          label: 'Montant des ventes (€)',
+          data,
+          backgroundColor: 'rgba(75, 192, 192, 0.2)',
+          borderColor: 'rgba(75, 192, 192, 1)',
+          borderWidth: 1,
+        },
+      ],
+    },
+    options: {
+      responsive: true,
+      plugins: {
+        legend: {
+          position: 'top',
+        },
+      },
+    },
+  });
+}
+
+function updatePaginationControls() {
+  document.getElementById('prev-page').disabled = currentPage === 1;
+  document.getElementById('next-page').disabled = currentPage * itemsPerPage >= totalSales.length;
+  document.getElementById('current-page').textContent = `Page ${currentPage}`;
+}
+
+async function loadSalesPage(page) {
+  setLoading(true);
+  const start = (page - 1) * itemsPerPage;
+  const end = start + itemsPerPage;
+  const sales = totalSales.slice(start, end);
+  renderSalesChart(sales);
+  updatePaginationControls();
+  setLoading(false);
+}
+
+async function refreshSales() {
+  try {
+    setLoading(true);
+    totalSales = await getSales();
+    currentPage = 1;
+    await loadSalesPage(currentPage);
+  } catch (error) {
+    salesOutput.textContent = 'Erreur lors du chargement des ventes.';
+  } finally {
+    setLoading(false);
+  }
+}
+
+// Ajouter des écouteurs pour la pagination
+document.getElementById('prev-page').addEventListener('click', async () => {
+  if (currentPage > 1) {
+    currentPage--;
+    await loadSalesPage(currentPage);
+  }
+});
+
+document.getElementById('next-page').addEventListener('click', async () => {
+  if (currentPage * itemsPerPage < totalSales.length) {
+    currentPage++;
+    await loadSalesPage(currentPage);
+  }
+});
+
+// Appeler refreshSales lors du chargement du tableau de bord
+refreshSales();
 
 async function refreshDashboard() {
   try {
